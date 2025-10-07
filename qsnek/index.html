@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+    <script src="index.js"></script>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quantum Snek ($QSNEK) — Insane Airdrop</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap');
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: 'Orbitron', sans-serif;
+        background: radial-gradient(circle at top, #031424, #010812 80%);
+        color: #d8e9ff;
+        overflow-x: hidden;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+        border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+        background: rgba(0, 10, 20, 0.85);
+        backdrop-filter: blur(6px);
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .logo h1 {
+        font-size: 1.8rem;
+        color: #fff;
+        letter-spacing: 2px;
+      }
+
+      .accent {
+        color: cyan;
+      }
+
+      .discord {
+        background: linear-gradient(90deg, #00ffff, #00ff80);
+        color: #000;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 30px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .discord:hover {
+        transform: scale(1.08);
+      }
+
+      .hero {
+        text-align: center;
+        padding: 100px 20px 80px;
+        position: relative;
+      }
+
+      .hero img {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 0 40px rgba(0, 255, 255, 0.4);
+        margin-bottom: 30px;
+        animation: float 4s ease-in-out infinite;
+      }
+
+      @keyframes float {
+        0%, 100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-15px);
+        }
+      }
+
+      .hero::before {
+        content: '';
+        position: absolute;
+        top: -100px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 800px;
+        height: 800px;
+        background: radial-gradient(circle, rgba(0, 255, 255, 0.15), transparent 70%);
+        filter: blur(60px);
+        z-index: 0;
+      }
+
+      .hero h2 {
+        color: cyan;
+        font-size: 3rem;
+        text-shadow: 0 0 20px cyan;
+        margin-bottom: 20px;
+        z-index: 1;
+        position: relative;
+      }
+
+      .hero p {
+        color: #a7d5ff;
+        max-width: 600px;
+        margin: 0 auto 40px;
+        line-height: 1.6;
+        z-index: 1;
+        position: relative;
+      }
+
+      .btn {
+        background: linear-gradient(90deg, #00ffff, #00ff80);
+        color: #000;
+        border: none;
+        padding: 15px 50px;
+        border-radius: 40px;
+        font-weight: 700;
+        font-size: 1.2rem;
+        cursor: pointer;
+        box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+        transition: all 0.3s;
+        z-index: 1;
+        position: relative;
+      }
+
+      .btn:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 40px rgba(0, 255, 255, 0.9);
+      }
+
+      .cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        margin: 80px auto;
+        max-width: 1000px;
+        padding: 0 20px;
+      }
+
+      .card {
+        background: rgba(0, 255, 255, 0.05);
+        border: 1px solid rgba(0, 255, 255, 0.2);
+        padding: 30px;
+        border-radius: 15px;
+        width: 280px;
+        transition: 0.3s;
+        text-align: center;
+      }
+
+      .card:hover {
+        box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+        transform: translateY(-6px);
+      }
+
+      .card h3 {
+        color: cyan;
+        margin-bottom: 10px;
+      }
+
+      .footer {
+        text-align: center;
+        border-top: 1px solid rgba(0, 255, 255, 0.15);
+        padding: 30px;
+        color: #93adc4;
+        font-size: 0.9rem;
+      }
+
+      @keyframes move-bg {
+        from {
+          background-position: 0 0;
+        }
+        to {
+          background-position: 200% 200%;
+        }
+      }
+
+      body::after {
+        content: '';
+        position: fixed;
+        inset: 0;
+        background: linear-gradient(130deg, rgba(0, 255, 255, 0.05), rgba(0, 255, 128, 0.05), transparent);
+        background-size: 400% 400%;
+        animation: move-bg 20s linear infinite;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <span style="font-size: 2rem">🐍</span>
+        <h1>Quantum Snek <span class="accent">$QSNEK</span></h1>
+      </div>
+      <button class="discord" onclick="alert('https://discord.gg/MTjZfUzT')">Join Discord</button>
+    </header>
+
+    <section class="hero">
+      <img src="-MiTV3u7_400x400.jpg" alt="Quantum Snek Logo" />
+      <h2>The Insane Quantum Airdrop</h2>
+      <p>
+        Claim your $QSNEK allocation and ride the quantum coil of infinite rewards. Boost your drop with referrals and climb the leaderboard!
+      </p>
+      <button class="btn" onclick="window.startConnect()"
+>Claim Airdrop</button>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Airdrop Pool</h3>
+        <p>45% of total supply</p>
+      </div>
+      <div class="card">
+        <h3>Referral Boost</h3>
+        <p>Earn up to 25% more $QSNEK</p>
+      </div>
+      <div class="card">
+        <h3>Snapshot Timer</h3>
+        <p id="timer">Loading...</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      © <span id="year"></span> Quantum Snek — The Quantum Coil Awaits
+    </footer>
+  </body>
+</html>
